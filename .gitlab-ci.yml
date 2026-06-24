@@ -1,0 +1,4 @@
+# Miroir automatique GitLab → GitHub (voir datiara/public/ci-templates)
+include:
+  - project: 'datiara/public/ci-templates'
+    file: '/mirror-to-github.yml'
