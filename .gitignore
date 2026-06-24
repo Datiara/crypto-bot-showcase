@@ -1,0 +1,15 @@
+# Secrets / clés — ne JAMAIS committer
+*.pem
+*.key
+*secret*
+.local-secrets.md
+kubeconfig*
+talosconfig
+
+# Artefacts Windows/WSL
+*Zone.Identifier
+
+# Divers
+__pycache__/
+*.pyc
+.DS_Store
